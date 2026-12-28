@@ -1,0 +1,24 @@
+name: test
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Validate tool CSV structure
+        run: |
+          python - <<'PY'
+          import csv
+          rows = list(csv.reader(open('工具清单.csv', encoding='utf-8')))
+          assert rows[0] == ['工具','场景线','类型价格','强项','局限','结论','状态'], rows[0]
+          data = [r for r in rows[1:] if any(c.strip() for c in r)]
+          assert len(data) >= 25, f"expect >=25 tools, got {len(data)}"
+          for r in data:
+              assert len(r) == 7, f"bad column count: {r}"
+          print("CSV OK:", len(data), "tools")
+          PY
