@@ -1,6 +1,6 @@
 # AI 工具选型对照表（知识工作者）
 
-![License](https://img.shields.io/badge/license-MIT-blue.svg) ![Type](https://img.shields.io/badge/type-guide-1f4e79.svg) ![PRs](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)
+![License](https://img.shields.io/badge/license-MIT-blue.svg) ![Type](https://img.shields.io/badge/type-guide-1f4e79.svg) ![PRs](https://img.shields.io/badge/PRs-welcome-brightgreen.svg) [![CI](https://github.com/suantea/ai-tool-guide/actions/workflows/test.yml/badge.svg)](https://github.com/suantea/ai-tool-guide/actions/workflows/test.yml)
 
 > 面向「每天要处理大量文档、但不写代码」的专业人士：法务、合规、审计、研究、咨询、编辑、行政。
 > 更新：2026-12。免费情况、价格以各工具官网最新为准，本表只做定位与取舍。
