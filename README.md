@@ -47,3 +47,17 @@
 
 > 本仓库内容由 AI 辅助整理，选型结论经本人实际使用与公开资料交叉核对。
 > 免费使用，可随意引用；如有更准的实测，欢迎提 Issue 或 PR。
+
+---
+
+## 更多作品
+
+本仓库是 [suantea 作品集](https://suantea.github.io/portfolio/) 的一部分。
+
+- [ai-doc-kit](https://github.com/suantea/ai-doc-kit) · 长文档三层拆解 + PDF 拆页
+- [meeting-minutes-kit](https://github.com/suantea/meeting-minutes-kit) · 会议纪要三层提炼
+- [file-organizer](https://github.com/suantea/file-organizer) · 文件自动归档（可撤销）
+- [writing-checklist](https://github.com/suantea/writing-checklist) · AI 写作自检清单 + 体检脚本
+- [tietie-virus](https://github.com/suantea/tietie-virus) · 防艾科普桌游 + 平衡仿真
+
+> 全部作品免费开源（MIT）。
